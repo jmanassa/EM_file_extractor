@@ -1,0 +1,8 @@
+# Ignore everything
+*
+
+# Allow this file
+!EM_file_extractor.py
+
+# Allow gitignore itself
+!.gitignore
